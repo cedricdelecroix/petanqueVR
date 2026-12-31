@@ -1,84 +1,396 @@
 {
+  "stations": [
+    {
+      "id": "reggae",
+      "name": "Reggae"
+    },
+    {
+      "id": "pop80",
+      "name": "Pop 80"
+    },
+    {
+      "id": "techno",
+      "name": "Techno"
+    },
+    {
+      "id": "triphop",
+      "name": "Trip-hop"
+    },
+    {
+      "id": "jazz",
+      "name": "Jazz"
+    },
+    {
+      "id": "humour",
+      "name": "Humour"
+    }
+  ],
   "results": [
     {
       "id": "cc03c18d3e3f",
       "name": "Ô douce France",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/cc03c18d3e3f.mp3"
-    },
-    {
-      "id": "fff095a282c6",
-      "name": "Cassoulet, ça cogne fort (techno)",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/fff095a282c6.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/cc03c18d3e3f.mp3",
+      "station": "reggae"
     },
     {
       "id": "7c3922eca458",
       "name": "Jump and Wave",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/7c3922eca458.mp3"
-    },
-    {
-      "id": "07282ff1ff6b",
-      "name": "Préparez vos fourchettes (deep house)",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/07282ff1ff6b.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/7c3922eca458.mp3",
+      "station": "reggae"
     },
     {
       "id": "290a0ecdd84e",
       "name": "Sous le ciel de France",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/290a0ecdd84e.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/290a0ecdd84e.mp3",
+      "station": "reggae"
     },
     {
       "id": "2382319936d2",
       "name": "Fromage de France",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/2382319936d2.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/2382319936d2.mp3",
+      "station": "reggae"
     },
     {
       "id": "fb2705fb3468",
       "name": "Belle France",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/fb2705fb3468.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/fb2705fb3468.mp3",
+      "station": "reggae"
     },
     {
       "id": "04f363cd2cfd",
       "name": "Lucky Lucky France",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/04f363cd2cfd.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/04f363cd2cfd.mp3",
+      "station": "reggae"
     },
     {
       "id": "f3db3d03ef77",
       "name": "Culture Culture",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/f3db3d03ef77.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/f3db3d03ef77.mp3",
+      "station": "reggae"
     },
     {
       "id": "209613a30be4",
       "name": "Green Green France",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/209613a30be4.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/209613a30be4.mp3",
+      "station": "reggae"
     },
     {
       "id": "ee819988bfa3",
       "name": "Oh La La, les femmes de France",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/ee819988bfa3.mp3"
-    },
-    {
-      "id": "98b88792e029",
-      "name": "Liberté, égalité, fraternité",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/98b88792e029.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/ee819988bfa3.mp3",
+      "station": "reggae"
     },
     {
       "id": "7a189237149a",
       "name": "Sweet Saturday",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/7a189237149a.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/7a189237149a.mp3",
+      "station": "reggae"
     },
     {
       "id": "a0c61d8f0d27",
       "name": "Stay With Me Tonight",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/a0c61d8f0d27.mp3"
-    },
-    {
-      "id": "e459137aaa52",
-      "name": "La France à table (acid house)",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/e459137aaa52.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/a0c61d8f0d27.mp3",
+      "station": "reggae"
     },
     {
       "id": "bb34c76f4fb2",
       "name": "Les plus beaux villages de France",
-      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/bb34c76f4fb2.mp3"
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/bb34c76f4fb2.mp3",
+      "station": "reggae"
+    },
+    {
+      "id": "42ae134bd50e",
+      "name": "Neon Heartbeat",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/42ae134bd50e.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "2936d9b72003",
+      "name": "Running with the Radio",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/2936d9b72003.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "c75ecebbdb14",
+      "name": "Cold War Romance",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/c75ecebbdb14.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "97b63a280a39",
+      "name": "Only Tonight",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/97b63a280a39.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "84546db78b98",
+      "name": "Electric Dreams Girl",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/84546db78b98.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "7acd3a7b8e71",
+      "name": "Paper Hearts",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/7acd3a7b8e71.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "80de0e00e69b",
+      "name": "Rebel Heart",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/80de0e00e69b.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "fa8a37f907ca",
+      "name": "Say You Will (duo)",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/fa8a37f907ca.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "70a17d1b1e1b",
+      "name": "Summer of Love 84 (duo)",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/70a17d1b1e1b.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "57969c686f58",
+      "name": "We Belong to the Night (duo)",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/57969c686f58.mp3",
+      "station": "pop80"
+    },
+    {
+      "id": "d4326aed38bc",
+      "name": "Berlin Concrete",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/d4326aed38bc.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "fd70cfdccd7d",
+      "name": "Dub Chamber",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/fd70cfdccd7d.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "bdbeae0629e7",
+      "name": "Aurora Lines",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/bdbeae0629e7.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "9fb10695c64a",
+      "name": "Peak Time Pressure",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/9fb10695c64a.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "dc42c6c7b985",
+      "name": "Hypnotic Spiral",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/dc42c6c7b985.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "1a89d30ecae9",
+      "name": "Horizon Drive",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/1a89d30ecae9.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "878eeff5420c",
+      "name": "Starlight Euphoria",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/878eeff5420c.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "05b0f6682442",
+      "name": "Deep Sea Electro",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/05b0f6682442.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "616b158231ca",
+      "name": "Liquid Motion",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/616b158231ca.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "cd06305ab303",
+      "name": "Hardcore Hurricane",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/cd06305ab303.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "588f22e89cea",
+      "name": "Harder Better Groove (vocoder)",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/588f22e89cea.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "071785215768",
+      "name": "System Online (voice)",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/071785215768.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "dd0a9cc06b05",
+      "name": "Electric Body (vocoder)",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/dd0a9cc06b05.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "7b03afce32df",
+      "name": "Lift Off (voice)",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/7b03afce32df.mp3",
+      "station": "techno"
+    },
+    {
+      "id": "4c295f99ffcf",
+      "name": "Harbour Lights",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/4c295f99ffcf.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "f6da408fe306",
+      "name": "Slow Satellite",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/f6da408fe306.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "461eaf71260e",
+      "name": "Velvet Fog",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/461eaf71260e.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "d45c1e380c46",
+      "name": "Tidal Dub",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/d45c1e380c46.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "bfc97f984c0b",
+      "name": "Ghost Orchestra",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/bfc97f984c0b.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "77f4ff92e467",
+      "name": "Paper Moon Dub",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/77f4ff92e467.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "8a6c759b8531",
+      "name": "Signal Lost",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/8a6c759b8531.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "1835010c63f5",
+      "name": "Blue Hour Breaks",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/1835010c63f5.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "d6ca5746d21b",
+      "name": "Safe in Your Arms",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/d6ca5746d21b.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "8601eb558571",
+      "name": "Slow Motion",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/8601eb558571.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "b8303560c1a8",
+      "name": "Half Light",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/b8303560c1a8.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "1e4cc41ae543",
+      "name": "Orbit",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/1e4cc41ae543.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "f1f1d0815181",
+      "name": "Overcast",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/f1f1d0815181.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "ba0a51cd604c",
+      "name": "Static Heart",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/ba0a51cd604c.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "562d4f0f7612",
+      "name": "Brick and Bone",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/562d4f0f7612.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "cf69cf6fb885",
+      "name": "Two Rivers",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/cf69cf6fb885.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "6ae18f6197d2",
+      "name": "Mirror Talk",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/6ae18f6197d2.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "35b4162a0b65",
+      "name": "Dawn Chorus",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/35b4162a0b65.mp3",
+      "station": "triphop"
+    },
+    {
+      "id": "29c0bcbc35be",
+      "name": "Moonlight on Madison",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/29c0bcbc35be.mp3",
+      "station": "jazz"
+    },
+    {
+      "id": "019de44c2e82",
+      "name": "The Way You Smile",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/019de44c2e82.mp3",
+      "station": "jazz"
+    },
+    {
+      "id": "8bb38cdee065",
+      "name": "Saturday in the City",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/8bb38cdee065.mp3",
+      "station": "jazz"
+    },
+    {
+      "id": "6799cb754b8b",
+      "name": "Autumn Letter",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/6799cb754b8b.mp3",
+      "station": "jazz"
+    },
+    {
+      "id": "8b979151644c",
+      "name": "Blue Velvet Hour",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/8b979151644c.mp3",
+      "station": "jazz"
+    },
+    {
+      "id": "a02a79e7c492",
+      "name": "Quiet Harbor",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/a02a79e7c492.mp3",
+      "station": "jazz"
+    },
+    {
+      "id": "fff095a282c6",
+      "name": "Cassoulet, ça cogne fort (techno)",
+      "audiodownload": "https://cedricdelecroix.github.io/petanqueVR/music/fff095a282c6.mp3",
+      "station": "humour"
     }
   ]
 }
